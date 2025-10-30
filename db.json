@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "email": "jane.smith@example.com",
+      "role": "User",
+      "bio": "Frontend enthusiast.",
+      "profile_image_url": "https://i.pravatar.cc/150?img=2"
+    },
+    {
+      "id": "3",
+      "name": "Peter Jones",
+      "email": "peter.jones@example.com",
+      "role": "User",
+      "bio": "Backend wizard.",
+      "profile_image_url": "https://i.pravatar.cc/150?img=3"
+    },
+    {
+      "id": "aa9b",
+      "name": "Admin ",
+      "email": "admincortex@gmail.com",
+      "password": "admin1234",
+      "role": "User",
+      "bio": "Admin",
+      "profile_image_url": "http://localhost:8000/uploads/62424a3e-9cdc-422f-a2c8-5cce272934e2.jpg"
+    },
+    {
+      "id": "0bb6",
+      "name": "Maxentia Raelyn",
+      "email": "max@gmail.com",
+      "role": "user",
+      "bio": "Manager"
+    },
+    {
+      "id": "14b1",
+      "name": "Annie George",
+      "email": "annie@gmail.com",
+      "role": "User",
+      "bio": "Team Lead"
+    },
+    {
+      "name": "Evangelin George",
+      "email": "evangelin@gmail.com",
+      "role": "User",
+      "bio": "Mern Intern",
+      "id": "9d97"
+    },
+    {
+      "id": "6d3b",
+      "name": "Maxentia  Raelyn",
+      "email": "maxentia@gmail.com",
+      "password": "max1234",
+      "role": "User",
+      "bio": "Team Leader",
+      "profile_image_url": "http://localhost:8000/uploads/62424a3e-9cdc-422f-a2c8-5cce272934e2.jpg"
+    },
+    {
+      "id": "7232",
+      "name": "Philip Joel",
+      "email": "philip@gmail.com",
+      "role": "User",
+      "bio": "Developer "
+    }
+  ]
+}
